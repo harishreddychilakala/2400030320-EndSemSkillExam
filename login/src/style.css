@@ -1,0 +1,106 @@
+body {
+    background-image: url("public/images/bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    /* Center the form */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 100vh;
+    margin: 0;
+}
+
+label {
+    color: white;
+}
+
+.form {
+    text-align: center;
+    padding: 40px 25px;
+    padding-top: 15px;
+
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+    font-size: 22px;   /* slightly reduced for better scaling */
+
+    background: rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(7px);
+    color: white;
+
+    width: 400px;
+    max-width: 90%;     /* âœ” Makes it responsive on mobile */
+
+    border-radius: 30px;
+}
+
+input {
+    background-color: transparent;
+    font-size: 25px;     /* smaller base font for better scaling */
+    width: 80%;          /* âœ” Auto-resize input boxes */
+    padding: 8px;
+    color: white;
+    border-radius: 20px;
+    border: 2px solid white;
+}
+
+input:hover {
+    border-color: rgb(82, 82, 85);
+}
+
+button {
+    background-color: rgb(125, 127, 129);
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+    border-color: black;
+}
+
+button:hover {
+    background-color: white;
+}
+
+/* --------------------------------------------------
+   ðŸ“± Responsive for Mobile Screens
+-------------------------------------------------- */
+
+@media (max-width: 600px) {
+    .form {
+        width: 90%;
+        padding: 25px 15px;
+        font-size: 18px;
+        border-radius: 20px;
+    }
+
+    input {
+        font-size: 20px;
+        width: 90%;
+        padding: 6px;
+    }
+
+    button {
+        font-size: 16px;
+        padding: 10px 15px;
+    }
+}
+
+@media (max-width: 400px) {
+    .form {
+        font-size: 16px;
+        padding: 20px 10px;
+    }
+
+    input {
+        font-size: 18px;
+        padding: 5px;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 8px 12px;
+    }
+}
